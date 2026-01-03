@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "Admin",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=John"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "user@example.com",
+      "password": "user123",
+      "role": "User",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Jane"
+    }
+  ]
+}

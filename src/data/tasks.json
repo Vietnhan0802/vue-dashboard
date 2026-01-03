@@ -1,0 +1,106 @@
+{
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Design new landing page",
+            "description": "Create a modern, responsive landing page design for the product",
+            "status": "completed",
+            "priority": "high",
+            "dueDate": "2026-01-05",
+            "tags": [
+                "design",
+                "ui"
+            ],
+            "createdAt": "2025-12-28"
+        },
+        {
+            "id": 2,
+            "title": "Implement authentication",
+            "description": "Add JWT-based authentication system with login and registration",
+            "status": "in-progress",
+            "priority": "high",
+            "dueDate": "2026-01-08",
+            "tags": [
+                "backend",
+                "security"
+            ],
+            "createdAt": "2025-12-29"
+        },
+        {
+            "id": 3,
+            "title": "Setup CI/CD pipeline",
+            "description": "Configure GitHub Actions for automated testing and deployment",
+            "status": "in-progress",
+            "priority": "medium",
+            "dueDate": "2026-01-10",
+            "tags": [
+                "devops"
+            ],
+            "createdAt": "2025-12-30"
+        },
+        {
+            "id": 4,
+            "title": "Write API documentation",
+            "description": "Document all REST API endpoints using Swagger/OpenAPI",
+            "status": "todo",
+            "priority": "medium",
+            "dueDate": "2026-01-12",
+            "tags": [
+                "documentation"
+            ],
+            "createdAt": "2025-12-31"
+        },
+        {
+            "id": 5,
+            "title": "Optimize database queries",
+            "description": "Review and optimize slow database queries for better performance",
+            "status": "todo",
+            "priority": "low",
+            "dueDate": "2026-01-15",
+            "tags": [
+                "backend",
+                "performance"
+            ],
+            "createdAt": "2026-01-01"
+        },
+        {
+            "id": 6,
+            "title": "Add dark mode support",
+            "description": "Implement dark mode toggle with system preference detection",
+            "status": "completed",
+            "priority": "medium",
+            "dueDate": "2026-01-03",
+            "tags": [
+                "ui",
+                "feature"
+            ],
+            "createdAt": "2025-12-27"
+        },
+        {
+            "id": 7,
+            "title": "Create user dashboard",
+            "description": "Build a comprehensive user dashboard with analytics",
+            "status": "in-progress",
+            "priority": "high",
+            "dueDate": "2026-01-07",
+            "tags": [
+                "frontend",
+                "feature"
+            ],
+            "createdAt": "2025-12-30"
+        },
+        {
+            "id": 8,
+            "title": "Mobile responsiveness fixes",
+            "description": "Fix UI issues on mobile devices and tablets",
+            "status": "todo",
+            "priority": "high",
+            "dueDate": "2026-01-06",
+            "tags": [
+                "ui",
+                "mobile"
+            ],
+            "createdAt": "2026-01-02"
+        }
+    ]
+}
